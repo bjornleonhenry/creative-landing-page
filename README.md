@@ -1,64 +1,94 @@
-# Promethean Protocols
+# Creative Landing Page
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/creativeskyai/promethean-protocols)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.app-black?style=for-the-badge)](https://v0.app/chat/projects/g7RYLC66p8F)
-[![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
+A fully interactive cyberpunk-themed landing page featuring a realistic terminal interface with Matrix-style code rain, functional commands, and dramatic system failure simulations.
 
-> **Access restricted. Authorized personnel only.**
+## Preview
 
-A fully interactive cyberpunk-themed landing page featuring a realistic terminal interface with Matrix-style code rain, functional commands, and dramatic system failure simulations. Built entirely with v0's intuitive interface.
+![Creative Landing Page](./public/creative-landing-page.png)
 
-## 🚀 Quick Start
+[Live Demo](https://creative-landing-page.bjornleonhenry.com)
 
-### Option 1: Use v0 Community Template (Recommended)
-**[📋 Clone from v0 Community](https://v0.app/community/cyberpunk-terminal-landing-page-8JxLcDfLPsc?b=b_94iBUcP8HMa)**
+## Features
 
-Clone the template to your v0 workspace, deploy instantly to Vercel, and customize with natural language prompts.
-
-### Option 2: Traditional Git Clone
-\`\`\`bash
-git clone https://github.com/CreativeSkyAI/promethean-protocols
-cd promethean-protocols
-npm install
-npm run dev
-\`\`\`
-
-## 🌐 Live Demo
-**[https://www.prometheanprotocols.com](https://www.prometheanprotocols.com)**
-
-## ✨ Features
-
-- 🖥️ **Interactive Terminal** - Fully functional command interface with authentic responses
-- 🌧️ **Matrix Code Rain** - Animated falling characters background effect
-- ⏰ **Real-time Clock** - Live UTC display in terminal header
-- 💥 **System Crash Simulation** - Dramatic failure sequence with ASCII art
-- 📱 **Responsive Design** - Optimized for all devices and screen sizes
-- 🎨 **Cyberpunk Aesthetic** - Authentic green-on-black terminal styling
-- 📚 **Comprehensive Documentation** - Entire codebase is thoroughly commented for easy understanding
+- **Interactive Terminal** - Fully functional command interface with authentic responses
+- **Matrix Code Rain** - Animated falling characters background effect
+- **Real-time Clock** - Live UTC display in terminal header
+- **System Crash Simulation** - Dramatic failure sequence with ASCII art
+- **Responsive Design** - Optimized for all devices and screen sizes
+- **Cyberpunk Aesthetic** - Authentic green-on-black terminal styling
+- **Comprehensive Documentation** - Entire codebase is thoroughly commented for easy understanding
 
 ### Terminal Commands
 - `help` - Display available commands
 - `whoami` - Show user information with social links
 - `time` - Display current date, time, and timezone
-- `about` - Information about Promethean Protocols
+- `about` - Information about the project
 - `clear` - Clear the terminal screen
 - `scan` - Run intrusion detection sequence
 - `trace` - Execute network trace to target host
-- `access` - Attempt to access promethean protocols
+- `access` - Attempt to access restricted protocols
 - `flipthebits` - Trigger dramatic system failure
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-- **Framework**: Next.js 15 with App Router
+- **Framework**: Next.js 14
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS v4
 - **UI Components**: shadcn/ui
-- **Development**: v0.app - AI-powered development platform
-- **Deployment**: Vercel
+- **Icons**: Lucide React
 
-## 📚 Code Documentation
+## Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- pnpm (recommended) or npm
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/bjornleonhenry/creative-landing-page.git
+cd creative-landing-page
+```
+
+2. Install dependencies:
+```bash
+pnpm install
+```
+
+3. Run the development server:
+```bash
+pnpm dev
+```
+
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Available Scripts
+
+- `pnpm dev` - Start development server
+- `pnpm build` - Build for production
+- `pnpm start` - Start production server
+- `pnpm lint` - Run ESLint
+
+## Project Structure
+
+```
+creative-landing-page/
+├── app/                    # Next.js app directory
+│   ├── globals.css        # Global styles
+│   ├── layout.tsx         # Root layout
+│   └── page.tsx           # Main landing page
+├── components/            # React components
+│   ├── code-rain.tsx     # Matrix-style background animation
+│   ├── hero-terminal.tsx # Interactive terminal component
+│   ├── terminal-footer.tsx # Terminal footer
+│   ├── terminal-header.tsx # Terminal header
+│   └── ui/               # Reusable UI components
+└── public/               # Static assets
+```
+
+## Code Documentation
 
 The entire codebase features comprehensive inline comments explaining:
 - Component architecture and functionality
@@ -69,7 +99,7 @@ The entire codebase features comprehensive inline comments explaining:
 
 This makes the project ideal for learning modern React patterns, animation techniques, and terminal interface design.
 
-## 🎯 Perfect For
+## Perfect For
 
 - Developers wanting a unique portfolio landing page
 - Gaming or tech company websites
@@ -77,21 +107,33 @@ This makes the project ideal for learning modern React patterns, animation techn
 - Interactive terminal demonstrations
 - Learning modern React and animation patterns
 
-## 🔧 Development
+## Customization
 
-Built with [v0.app](https://v0.app/), enabling rapid prototyping through natural conversation. The project showcases how v0 transforms complex ideas into production-ready code without traditional barriers.
+To customize this landing page:
 
-## 📄 License
+1. Update the terminal commands in `components/hero-terminal.tsx`
+2. Modify the color scheme in `tailwind.config.ts`
+3. Replace the Matrix code rain characters in `components/code-rain.tsx`
+4. Update the metadata in `app/layout.tsx`
 
-MIT License - see [LICENSE](LICENSE) for details.
+## Deployment
 
-## 👤 Author
+This project is optimized for deployment on Vercel:
 
-- **CreativeSky.AI**
-- Website: [CreativeSky.AI](https://creativesky.ai)
-- X: [@CreativeSkyAI](https://x.com/CreativeSkyAI)
-- GitHub: [@CreativeSkyAI](https://github.com/CreativeSkyAI)
+1. Push your code to GitHub
+2. Connect your repository to Vercel
+3. Deploy automatically
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## Author
+
+**Bjorn Leon Henry**
+- Website: [bjornleonhenry.com](https://bjornleonhenry.com)
+- GitHub: [@bjornleonhenry](https://github.com/bjornleonhenry)
 
 ---
 
-*Built with ❤️ using v0.app and deployed on Vercel*
+Built with Next.js and deployed on Vercel
